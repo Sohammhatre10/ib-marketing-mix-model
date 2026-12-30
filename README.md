@@ -4,8 +4,6 @@ A Bayesian Marketing Mix Model (MMM) built using **Google Meridian** to measure 
 
 The project demonstrates an end-to-end marketing analytics workflow, combining Bayesian modelling, GPU-based training, and asynchronous model serving on AWS SageMaker.
 
-> **Project Status:** Development in progress. Meridian training and SageMaker deployment have not yet been validated end to end. The project currently uses synthetic marketing data.
-
 ## Overview
 
 Marketing teams invest across multiple channels, but understanding which channels actually contribute to business outcomes is challenging. Traditional attribution models often overlook delayed marketing effects, diminishing returns, and external market conditions.
